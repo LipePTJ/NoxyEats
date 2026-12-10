@@ -1,42 +1,42 @@
-import { StyleSheet } from 'react-native';
-import { colors } from '../../themes/colors';
+import { StyleSheet } from "react-native"
+import { colors } from "../../themes/colors"
 
 export const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: colors.background,
+    backgroundColor: colors.colorWhite,
   },
   content: {
     flex: 1,
     paddingHorizontal: 24,
-    justifyContent: 'center',
+    justifyContent: "center",
   },
   header: {
-    alignItems: 'center',
+    alignItems: "center",
     marginBottom: 24,
   },
   mascotLogo: {
     width: 155,
     height: 155,
-    resizeMode: 'contain',
+    resizeMode: "contain",
     marginBottom: 8,
   },
   logoText: {
     fontSize: 28,
-    fontWeight: '900',
-    color: colors.textPrimary,
+    fontWeight: "900",
+    color: colors.colorDark,
     letterSpacing: 1,
   },
   welcomeTitle: {
     fontSize: 16,
-    fontWeight: '600',
-    color: colors.textPrimary,
+    fontWeight: "600",
+    color: colors.colorDark,
     marginTop: 8,
   },
   welcomeSubtitle: {
     fontSize: 13,
-    color: colors.textSecondary,
-    textAlign: 'center',
+    color: colors.colorGray,
+    textAlign: "center",
     marginTop: 4,
     paddingHorizontal: 20,
   },
@@ -45,39 +45,39 @@ export const styles = StyleSheet.create({
   },
   label: {
     fontSize: 13,
-    fontWeight: '600',
-    color: colors.textPrimary,
+    fontWeight: "600",
+    color: colors.colorDark,
     marginBottom: 6,
   },
   input: {
-    backgroundColor: colors.surface,
+    backgroundColor: colors.colorSurface,
     borderRadius: 12,
     paddingHorizontal: 16,
     height: 48,
     fontSize: 14,
-    color: colors.textPrimary,
+    color: colors.colorDark,
     marginBottom: 14,
   },
   forgotPassword: {
-    alignSelf: 'flex-end',
+    alignSelf: "flex-end",
   },
   forgotPasswordText: {
     fontSize: 12,
-    color: colors.primary,
-    fontWeight: '500',
+    color: colors.colorOrange,
+    fontWeight: "500",
   },
   actions: {
     gap: 12,
   },
   ghostButton: {
     height: 40,
-    alignItems: 'center',
-    justifyContent: 'center',
+    alignItems: "center",
+    justifyContent: "center",
     marginTop: 4,
   },
   ghostButtonText: {
-    color: colors.textPrimary,
+    color: colors.colorDark,
     fontSize: 14,
-    fontWeight: '700',
+    fontWeight: "700",
   },
-});
+})

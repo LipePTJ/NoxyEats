@@ -1,11 +1,13 @@
-import React from 'react';
-import { TouchableOpacity, Text } from 'react-native';
-import { styles } from './style';
+import { Pressable, Text } from "react-native"
+import { styles } from "./style"
 
-export const ButtonPrimary = ({ title, onPress, style }) => {
-  return (
-    <TouchableOpacity style={[styles.button, style]} onPress={onPress} activeOpacity={0.8}>
-      <Text style={styles.text}>{title}</Text>
-    </TouchableOpacity>
-  );
-};
+export const ButtonPrimary = ({ title, onPress }) => {
+    return(
+        <Pressable
+            style={({ pressed }) => [styles.btnPrimary, pressed && { opacity: 0.85 }]}
+            onPress={onPress}
+        >
+            <Text style={styles.txtBtnPrimary}>{title}</Text>
+        </Pressable>
+    )
+}

@@ -1,37 +1,35 @@
-import React, { useState } from 'react';
+import { useState } from "react"
 import {
   View,
   Text,
   TextInput,
-  TouchableOpacity,
-  SafeAreaView,
+  Pressable,
   KeyboardAvoidingView,
   Platform,
   Image,
-} from 'react-native';
-import { colors } from '../../themes/colors';
-import { ButtonPrimary } from '../../components/ButtonPrimary';
-import { ButtonOutline } from '../../components/ButtonOutline';
-import { styles } from './style';
+} from "react-native"
+import { SafeAreaView } from "react-native-safe-area-context"
+import { colors } from "../../themes/colors"
+import { ButtonPrimary } from "../../components/ButtonPrimary"
+import { ButtonOutline } from "../../components/ButtonOutline"
+import logo from "../../assets/noxy-logo.png"
+import { styles } from "./style"
 
 export const LoginScreen = ({ navigation }) => {
-  const [email, setEmail] = useState('');
-  const [password, setPassword] = useState('');
+  const [email, setEmail] = useState("")
+  const [password, setPassword] = useState("")
 
   return (
     <SafeAreaView style={styles.container}>
       <KeyboardAvoidingView
-        behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+        behavior={Platform.OS === "ios" ? "padding" : "height"}
         style={styles.content}
       >
         <View style={styles.header}>
-          <Image
-            source={require('../../assets/noxy-logo.png')}
-            style={styles.mascotLogo}
-          />
+          <Image source={logo} style={styles.mascotLogo} />
 
           <Text style={styles.logoText}>
-            NO<Text style={{ color: colors.primary }}>XY</Text>
+            NO<Text style={{ color: colors.colorOrange }}>XY</Text>
           </Text>
           <Text style={styles.welcomeTitle}>Bem-vindo!</Text>
           <Text style={styles.welcomeSubtitle}>
@@ -44,7 +42,7 @@ export const LoginScreen = ({ navigation }) => {
           <TextInput
             style={styles.input}
             placeholder="seuemail@exemplo.com"
-            placeholderTextColor={colors.textSecondary}
+            placeholderTextColor={colors.colorGray}
             keyboardType="email-address"
             autoCapitalize="none"
             value={email}
@@ -55,36 +53,36 @@ export const LoginScreen = ({ navigation }) => {
           <TextInput
             style={styles.input}
             placeholder="••••••••"
-            placeholderTextColor={colors.textSecondary}
+            placeholderTextColor={colors.colorGray}
             secureTextEntry
             value={password}
             onChangeText={setPassword}
           />
 
-          <TouchableOpacity style={styles.forgotPassword}>
+          <Pressable style={styles.forgotPassword}>
             <Text style={styles.forgotPasswordText}>Esqueci minha senha</Text>
-          </TouchableOpacity>
+          </Pressable>
         </View>
 
         <View style={styles.actions}>
           <ButtonPrimary
             title="Entrar"
-            onPress={() => navigation.replace('MainTabs')}
+            onPress={() => navigation.replace("home")}
           />
 
           <ButtonOutline
             title="Criar conta"
-            onPress={() => navigation.navigate('Register')}
+            onPress={() => navigation.navigate("register")}
           />
 
-          <TouchableOpacity
+          <Pressable
             style={styles.ghostButton}
-            onPress={() => navigation.replace('MainTabs')}
+            onPress={() => navigation.replace("home")}
           >
             <Text style={styles.ghostButtonText}>Explorar Menu</Text>
-          </TouchableOpacity>
+          </Pressable>
         </View>
       </KeyboardAvoidingView>
     </SafeAreaView>
-  );
-};
+  )
+}

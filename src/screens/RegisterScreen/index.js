@@ -1,29 +1,30 @@
-import React, { useState } from 'react';
+import { useState } from "react"
 import {
   View,
   Text,
   TextInput,
-  TouchableOpacity,
-  SafeAreaView,
+  Pressable,
   KeyboardAvoidingView,
   Platform,
   ScrollView,
   Image,
-} from 'react-native';
-import { colors } from '../../themes/colors';
-import { ButtonPrimary } from '../../components/ButtonPrimary';
-import { styles } from './style';
+} from "react-native"
+import { SafeAreaView } from "react-native-safe-area-context"
+import { colors } from "../../themes/colors"
+import { ButtonPrimary } from "../../components/ButtonPrimary"
+import noxyFeliz from "../../assets/noxy-feliz.png"
+import { styles } from "./style"
 
 export const RegisterScreen = ({ navigation }) => {
-  const [name, setName] = useState('');
-  const [email, setEmail] = useState('');
-  const [phone, setPhone] = useState('');
-  const [password, setPassword] = useState('');
+  const [name, setName] = useState("")
+  const [email, setEmail] = useState("")
+  const [phone, setPhone] = useState("")
+  const [password, setPassword] = useState("")
 
   return (
     <SafeAreaView style={styles.container}>
       <KeyboardAvoidingView
-        behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+        behavior={Platform.OS === "ios" ? "padding" : "height"}
         style={{ flex: 1 }}
       >
         <ScrollView
@@ -31,10 +32,7 @@ export const RegisterScreen = ({ navigation }) => {
           showsVerticalScrollIndicator={false}
         >
           <View style={styles.header}>
-            <Image
-              source={require('../../assets/noxy-feliz.png')}
-              style={styles.mascotHappy}
-            />
+            <Image source={noxyFeliz} style={styles.mascotHappy} />
             <Text style={styles.title}>Crie sua conta</Text>
             <Text style={styles.subtitle}>É rapidinho! Preencha seus dados.</Text>
           </View>
@@ -44,7 +42,7 @@ export const RegisterScreen = ({ navigation }) => {
             <TextInput
               style={styles.input}
               placeholder="Seu nome"
-              placeholderTextColor={colors.textSecondary}
+              placeholderTextColor={colors.colorGray}
               value={name}
               onChangeText={setName}
             />
@@ -53,7 +51,7 @@ export const RegisterScreen = ({ navigation }) => {
             <TextInput
               style={styles.input}
               placeholder="seuemail@exemplo.com"
-              placeholderTextColor={colors.textSecondary}
+              placeholderTextColor={colors.colorGray}
               keyboardType="email-address"
               autoCapitalize="none"
               value={email}
@@ -64,7 +62,7 @@ export const RegisterScreen = ({ navigation }) => {
             <TextInput
               style={styles.input}
               placeholder="(00) 00000-0000"
-              placeholderTextColor={colors.textSecondary}
+              placeholderTextColor={colors.colorGray}
               keyboardType="phone-pad"
               value={phone}
               onChangeText={setPhone}
@@ -74,7 +72,7 @@ export const RegisterScreen = ({ navigation }) => {
             <TextInput
               style={styles.input}
               placeholder="Crie uma senha"
-              placeholderTextColor={colors.textSecondary}
+              placeholderTextColor={colors.colorGray}
               secureTextEntry
               value={password}
               onChangeText={setPassword}
@@ -83,17 +81,17 @@ export const RegisterScreen = ({ navigation }) => {
 
           <ButtonPrimary
             title="Criar minha conta"
-            onPress={() => navigation.replace('MainTabs')}
+            onPress={() => navigation.replace("home")}
           />
 
           <View style={styles.footer}>
             <Text style={styles.footerText}>Já tem uma conta? </Text>
-            <TouchableOpacity onPress={() => navigation.goBack()}>
+            <Pressable onPress={() => navigation.goBack()}>
               <Text style={styles.footerLink}>Entrar</Text>
-            </TouchableOpacity>
+            </Pressable>
           </View>
         </ScrollView>
       </KeyboardAvoidingView>
     </SafeAreaView>
-  );
-};
+  )
+}

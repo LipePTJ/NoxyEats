@@ -1,18 +1,18 @@
-import { StyleSheet } from 'react-native';
-import { colors } from '../../themes/colors';
+import { StyleSheet } from "react-native"
+import { colors } from "../../themes/colors"
 
 export const styles = StyleSheet.create({
-  button: {
-    backgroundColor: colors.primary,
-    height: 50,
-    borderRadius: 25,
-    alignItems: 'center',
-    justifyContent: 'center',
-    width: '100%',
-  },
-  text: {
-    color: '#FFFFFF',
-    fontSize: 15,
-    fontWeight: '700',
-  },
-});
+    btnPrimary: {
+        backgroundColor: colors.colorOrange,
+        height: 50,
+        borderRadius: 25,
+        alignItems: "center",
+        justifyContent: "center",
+        width: "100%",
+    },
+    txtBtnPrimary: {
+        color: colors.colorWhite,
+        fontSize: 15,
+        fontWeight: "700",
+    }
+})
