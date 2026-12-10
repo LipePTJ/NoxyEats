@@ -1,4 +1,4 @@
-# NoxyEats 🍔🍕🍣
+# NoxyEats 
 
 Aplicativo mobile de delivery de comida desenvolvido em **React Native** com **Expo**, focado em uma experiência rápida, intuitiva e com identidade visual própria.
 
@@ -21,7 +21,7 @@ Aplicativo mobile de delivery de comida desenvolvido em **React Native** com **E
 
 ---
 
-## 📂 Estrutura de Pastas
+##  Estrutura de Pastas
 
 ```text
 src/
