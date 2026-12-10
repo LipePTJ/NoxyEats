@@ -4,7 +4,7 @@ Aplicativo mobile de delivery de comida desenvolvido em **React Native** com **E
 
 ---
 
-## 📱 Funcionalidades
+##  Funcionalidades
 
 * **Autenticação (`login` e `register`):** Telas de login, cadastro de usuário e acesso rápido para explorar o cardápio.
 * **Tela Inicial (`home`):** Exibição do endereço de entrega, barra de busca integrada, banner promocional, acesso rápido por categorias e vitrine horizontal de itens mais vendidos.
@@ -13,7 +13,7 @@ Aplicativo mobile de delivery de comida desenvolvido em **React Native** com **E
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 * **React Native** & **Expo**
 * **React Navigation** (`@react-navigation/native` e `@react-navigation/native-stack`)
